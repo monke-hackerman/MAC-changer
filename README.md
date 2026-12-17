@@ -6,6 +6,7 @@ your parents (lame-o) have placed a perental control so your wifi is turned off
 
 Then you've come to the right place. i mean you can just do this on your own it's really just a script to make it faster to do so...
 
+## then you just
 Change your adapter name in theReader line 5, then
 dowload python (if you dont have it installed) and run RadomizeYourMAC.py
 
