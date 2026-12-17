@@ -2,7 +2,7 @@
 Hey kids, this is a simple python scrpit to change your NetworkAddress regestry key.
 Imagine you're on Google mesh WI-FI rounter but want that ethernet SPEED, so your on ethernet
 ## but
-your parents (lemo) have placed a perental control so your wifi is turned off
+your parents (lame-o) have placed a perental control so your wifi is turned off
 
 Then you've come to the right place. i mean you can just do this on your own it's really just a script to make it faster to do so...
 
