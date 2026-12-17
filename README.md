@@ -9,4 +9,4 @@ Then you've come to the right place. i mean you can just do this on your own it'
 Change your adapter name in theReader line 5, then
 dowload python (if you dont have it installed) and run RadomizeYourMAC.py
 
-OFC this only works on win11 no shit cuz mac (apple not addres) and linux hacve supperior unix so they have better solutions then beta win11
+OFC this only works on win11 no shit cuz mac (apple not addres) and linux have supperior unix so they have better solutions then beta win11
