@@ -1,0 +1,9 @@
+# the reader
+# only add lines when needed
+#Device name as line 5 always
+
+Realtek PCIe 2.5GbE Family Controller
+
+#how get device name
+#open cmd > type ipconfig /all > find your desired adpter and copy the Description
+#for more indepth i recomend googleing a litte bit before hand kids.
